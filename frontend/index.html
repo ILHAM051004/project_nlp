@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NusaGuide</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="logo">
+          <img src="../images/logo.png" alt="logo" />
+
+          <h2>NusaGuide</h2>
+        </div>
+
+        <div class="menu-nav">
+          <a href="index.html" class="nav-btn active"> 💬 Chatbot Wisata </a>
+
+          <a href="sentiment.html" class="nav-btn"> 📊 Analisis Sentimen </a>
+        </div>
+
+        <div class="menu-title">Riwayat Percakapan</div>
+
+        <div class="history">
+          <div class="history-item">🌊 Pantai Bali</div>
+
+          <div class="history-item">🕌 Wisata Aceh</div>
+
+          <div class="history-item">🌲 Wisata Riau</div>
+
+          <div class="history-item">🏞️ Danau Toba</div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <div class="hero" id="hero">
+          <img src="../images/logo.png" class="hero-logo" />
+
+          <p>
+            Temukan destinasi wisata terbaik Indonesia berdasarkan review dan
+            analisis sentimen wisatawan.
+          </p>
+
+          <div class="quick-prompt">
+            <button>Wisata alam di Riau</button>
+
+            <button>Pantai terbaik di Bali</button>
+
+            <button>Wisata religi di Aceh</button>
+          </div>
+        </div>
+
+        <div id="chatBox"></div>
+
+        <div class="chat-input">
+          <input
+            type="text"
+            id="message"
+            placeholder="Tanyakan wisata Indonesia..."
+          />
+
+          <button onclick="sendMessage()">➜</button>
+        </div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

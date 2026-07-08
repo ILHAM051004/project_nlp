@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>NusaGuide | Analisis Sentimen</title>
+
+    <link rel="stylesheet" href="sentiment.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="logo">
+          <img src="../images/logo.png" />
+
+          <h2>NusaGuide</h2>
+        </div>
+
+        <div class="menu-nav">
+          <a href="index.html" class="nav-btn"> 💬 Chatbot Wisata </a>
+
+          <a href="sentiment.html" class="nav-btn active">
+            📊 Analisis Sentimen
+          </a>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="menu-title">Lokasi Populer</div>
+
+        <div class="history">
+          <div class="history-item">🏝 Bali</div>
+
+          <div class="history-item">🌲 Riau</div>
+
+          <div class="history-item">🕌 Aceh</div>
+
+          <div class="history-item">🏞 Sumatera Barat</div>
+
+          <div class="history-item">🌋 Jawa Timur</div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <div class="header">
+          <img src="../images/logo.png" class="header-logo" />
+
+          <h1>Analisis Sentimen Destinasi Wisata</h1>
+
+          <p>
+            Cari lokasi wisata kemudian lihat rating, hasil analisis sentimen
+            serta kata yang paling sering muncul dari review wisatawan.
+          </p>
+        </div>
+
+        <div class="search-box">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Masukkan provinsi atau kota..."
+          />
+
+          <button onclick="searchWisata()">🔍 Cari</button>
+        </div>
+
+        <div class="result-title" id="resultTitle">
+          Menampilkan seluruh destinasi wisata
+        </div>
+
+        <div id="cardContainer" class="card-container"></div>
+      </main>
+    </div>
+
+    <script src="sentiment.js"></script>
+  </body>
+</html>
